@@ -1,0 +1,16 @@
+{
+  "name": "@xie/new-session",
+  "id": "dsh-plugin-new-session",
+  "version": "2.0.0",
+  "displayName": "自定义新会话",
+  "description": "提供面向模型的 new_session_models 和 new_session_create 工具：列出模型与权限档位，并在指定工作目录创建会话。",
+  "features": [
+    "列出模型 provider、模型、思考强度与权限档位",
+    "按指定工作目录、模型、思考强度和权限档位创建新会话",
+    "仅设置本会话参数，不改动全局默认"
+  ],
+  "platforms": ["win32", "darwin", "linux"],
+  "architectures": ["x64", "arm64"],
+  "dsh": ">=0.3.0",
+  "assetPrefix": "xie-new-session-"
+}
