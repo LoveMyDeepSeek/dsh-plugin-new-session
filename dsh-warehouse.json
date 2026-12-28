@@ -1,7 +1,7 @@
 {
   "name": "@xie/new-session",
   "id": "dsh-plugin-new-session",
-  "version": "2.0.0",
+  "version": "1.0.0",
   "displayName": "自定义新会话",
   "description": "提供面向模型的 new_session_models 和 new_session_create 工具：列出模型与权限档位，并在指定工作目录创建会话。",
   "features": [
